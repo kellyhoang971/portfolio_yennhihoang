@@ -237,28 +237,55 @@ section>h2,.pile+h2{font-size:clamp(24px,2.1vw,29px);max-width:none;margin-botto
 .stand{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 40px}.stand dt{font-weight:700;color:var(--navy)}
 .sec .docs{grid-template-columns:1fr 1fr}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);padding:26px 0 30px}.hero .face{width:150px;order:-1}.hero p{font-size:16px}.intro,.stand,.why,.sec .docs{grid-template-columns:minmax(0,1fr)}.intro{padding:20px 0 30px}#stages li{display:block;padding:14px 0}#stages b{font-size:17px}#stages a{margin-top:4px}}
+/* Home layout: pen strokes, features, lists */
+.top{grid-template-columns:auto 1fr;padding-top:28px}.top nav{grid-column:auto;justify-content:flex-end;border:0;padding:0}.top nav a{border-bottom:1px solid var(--line)}.top nav a:hover{border-color:var(--red)}
+#home section{border:0;padding-block:60px 68px}#home section>h2{font-size:clamp(25px,3vw,40px);line-height:1.45;margin:0 0 36px}#home .lede{margin:-14px 0 36px}
+.label{font-size:13px;font-weight:700;color:var(--red);margin-bottom:12px}
+.hero{grid-template-columns:minmax(0,1fr) 320px;padding:60px 0 36px}.hero h1{font-size:clamp(26px,3.5vw,48px);line-height:1.48;max-width:none}.hero .face{width:100%;aspect-ratio:9/10;border-radius:18px}
+address{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:20px;font-style:normal;font-size:15px}address a{text-decoration:underline;text-underline-offset:4px;padding:6px 0}address span{color:var(--grey);padding:6px 0}
+.pen{position:relative;display:inline-block;white-space:nowrap}.pen svg{position:absolute;overflow:visible;pointer-events:none;fill:none;stroke:var(--red);stroke-width:4;stroke-linecap:round}
+.ring{margin-inline:.28em}.ring svg{left:-.35em;top:.02em;width:calc(100% + .7em);height:calc(100% - .02em)}.line svg{left:0;bottom:0;width:100%;height:.18em}
+.pen path,.wave path{vector-effect:non-scaling-stroke}
+.wave{display:block;position:relative;height:110px;width:100vw;margin-inline:calc(50% - 50vw)}.wave svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--red);stroke-width:2;stroke-linecap:round}
+.pen svg,.wave svg{clip-path:inset(-20px 100% -20px -20px);transition:clip-path 1.1s .15s ease-out}.in svg{clip-path:inset(-20px)}
+.ico{display:block;width:32px;height:32px;fill:none;stroke:var(--red);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:56px;align-items:center;margin-bottom:68px}.feat:nth-child(even){grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.feat:nth-child(even) .shot{order:-1}
+.feat h3{font:600 clamp(21px,2vw,28px)/1.4 Domine,Georgia,serif;margin:4px 0 12px}.feat .kind{color:var(--grey);font-size:15px}.feat .stat{font-size:15px;font-weight:700;color:var(--navy);margin-top:14px}
+.shot{display:block;border:1px solid var(--line);border-radius:14px;overflow:hidden}.shot:hover{color:inherit;border-color:var(--ink)}.shot .scr h3{font:700 20px/1.4 "Space Grotesk",system-ui,sans-serif;margin:0}.shot .scr{pointer-events:none}
+.arrow a{display:inline-block;font-weight:700;padding:12px 0}.arrow a::after,.list a::after{content:"";display:inline-block;width:20px;height:12px;margin-left:10px;background:currentColor;clip-path:polygon(0 42%,72% 42%,52% 8%,64% 0,100% 50%,64% 100%,52% 92%,72% 58%,0 58%);transition:transform .25s}.arrow a:hover::after,.list a:hover::after{transform:translateX(6px)}
+.list li{border-top:1px solid var(--line)}.list li:last-child{border-bottom:1px solid var(--line)}.list a{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1.5fr) 34px;gap:20px;align-items:center;padding:22px 0}.list b{font-size:18px}.list a::after{width:30px;height:18px;margin:0}
+.papers li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;align-items:center;padding:20px 0;border-top:1px solid var(--line)}.papers li:last-child{border-bottom:1px solid var(--line)}.papers .cover{display:grid;place-items:center;height:104px;padding:12px;border-radius:12px;background:var(--g);font:600 16px/1.4 Domine,Georgia,serif;color:var(--navy);text-align:center}.papers .to{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:6px}.papers .to a{padding:7px 0;color:var(--red);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr);gap:4px}.top nav{justify-content:flex-start}#home h2 br{display:none}#home section{padding-block:36px 44px}#home .lede{margin-top:-18px}.hero{grid-template-columns:minmax(0,1fr);padding:28px 0 20px}.hero .face{width:min(240px,100%);order:0}.wave{height:60px}.feat,.feat:nth-child(even){grid-template-columns:minmax(0,1fr);gap:20px;margin-bottom:44px}.feat:nth-child(even) .shot{order:0}.list a{grid-template-columns:32px minmax(0,1fr) 30px;gap:2px 14px}.list a span{grid-column:2;grid-row:2}.papers li{grid-template-columns:minmax(0,1fr);gap:12px}.papers .cover{height:72px}}
+@media(max-width:860px){#stages{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){#stages{grid-template-columns:minmax(0,1fr);gap:8px}}
+@media(prefers-reduced-motion:reduce){.pen svg,.wave svg{clip-path:none}}
 </style></head><body>
 <div class="wrap">
 <header class="top">
- <a class="me" href="#home"><span class="face"></span><span><b>Yen Nhi Hoang</b><small>Technical Product Owner, Ho Chi Minh City</small></span></a>
- <address><a href="mailto:htyn09072001@gmail.com">htyn09072001@gmail.com</a><a href="tel:+84365599856">0365 599 856</a><a href="https://www.linkedin.com/in/nhihoangthiyen">linkedin.com/in/nhihoangthiyen</a></address>
- <nav aria-label="Main"><a href="#works">Work</a><a href="#journey">How I Decide</a><a href="#impact">Experience</a></nav>
+ <a class="me" href="#home"><b>Yen Nhi Hoang</b></a>
+ <nav aria-label="Main"><a href="#story">Problem</a><a href="#journey">How I decide</a><a href="#works">Work</a><a href="#papers">Documents</a><a href="#impact">Experience</a></nav>
 </header>
 
 <main>
 <div id="home">
- <div class="hero"><div><h1>Hi, I'm Yen Nhi Hoang, a <span class="type" id="type" aria-label="product owner">product_owner</span><br>I turn supplier APIs into bookings people can rely on.</h1><p>I work on tours, flights, hotels, visas and an agent portal, from the first question to the release. In travel, the hard part starts after the payment, so I plan early for what can fail.</p><div class="go"><a href="#works">See the work</a><a href="mailto:htyn09072001@gmail.com">Email me</a></div></div><span class="face"></span></div>
+ <div class="hero"><div><h1>Hi, I'm <span class="pen line">Yen Nhi Hoang</span>,<br>a <span class="type" id="type" aria-label="product owner">product_owner</span><br>I turn supplier APIs into<br><span class="pen ring">bookings</span> people can rely on.</h1><p>I work on tours, flights, hotels, visas and an agent portal, from the first question to the release. In travel, the hard part starts after the payment, so I plan early for what can fail.</p>
+ <address><a href="mailto:htyn09072001@gmail.com">htyn09072001@gmail.com</a><a href="tel:+84365599856">0365 599 856</a><a href="https://www.linkedin.com/in/nhihoangthiyen">LinkedIn</a><span>Ho Chi Minh City</span></address></div><span class="face"></span></div>
+ <i class="wave" data-d="M0 95C150 20 300 8 420 22M760 70C860 118 960 112 1040 74C1130 104 1230 100 1330 72"></i>
 
-
- <section id="story"><h2>From Travel Agency to Online Travel Agency</h2><p class="lede">The company website introduced tours but could not sell them. Selling online changes where the data comes from, how money moves, and what happens when something fails.</p>
+ <section id="story"><p class="label">The problem</p><h2>The website could show tours, <br>but it could not <span class="pen ring">sell</span> them.</h2><p class="lede">Moving from a travel agency to an online one changes where the data comes from, how money moves, and what happens when something fails.</p>
  <div class="shift" id="shift"></div></section>
+ <i class="wave" data-d="M0 12C220 110 470 118 690 60"></i>
 
- <section id="works"><h2>Featured Work</h2><div class="work" id="list"></div></section>
+ <section id="journey"><p class="label">How I decide</p><h2>Find where <span class="pen ring">trust</span> breaks, <br>then <span class="pen line">start there</span>.</h2><ol id="stages"></ol></section>
+ <i class="wave" data-d="M0 100C240 10 520 -4 760 60C810 74 850 82 890 86"></i>
 
- <section id="journey"><h2>How I Decide</h2><ol id="stages"></ol></section>
+ <section id="works"><p class="label">Selected work</p><h2><span class="pen ring">Built</span>, launched <br>and <span class="pen line">followed up</span>.</h2><div id="feats"></div><ul class="list" id="others"></ul></section>
+ <i class="wave" data-d="M1440 12C1220 112 980 112 780 50"></i>
 
- <section id="impact"><h2>Experience</h2>
- <ul class="rows"><li class="wide"><b>Du Lich Viet</b><span>Technical Product Owner<br>Mar 2026 to present</span><span>Online travel marketplace, ERP integration, flight booking and B2B portal, with a small engineering team</span></li><li class="wide"><b>Mention.vn</b><span>Product Owner / BA<br>Bluebolt Software</span><span>Roadmap, backlog, user interviews and competitor research with a 15-member team</span></li><li class="wide"><b>CMD Royal</b><span>Product Owner / BA<br>Bluebolt Software</span><span>Web, app and POS delivery on schedule in three months, with an eight-member team</span></li></ul></section>
+ <section id="papers"><p class="label">Documents</p><h2>The thinking, <span class="pen line">written down</span>.</h2><ul class="papers" id="docs"></ul></section>
+ <i class="wave" data-d="M0 20C160 90 320 100 480 72"></i>
+
+ <section id="impact"><p class="label">Experience</p><h2>Travel now, <span class="pen line">other products</span> before.</h2>
+ <ul class="rows"><li class="wide"><b>Du Lich Viet</b><span>Technical Product Owner<br>Mar 2026 to present</span><span>Online travel marketplace, ERP integration, flight booking and B2B portal, with a small engineering team</span></li><li class="wide"><b>Mention.vn</b><span>Product Owner<br>Bluebolt Software</span><span>AI social listening: posts from websites and social channels, summarized and sorted as positive, negative or neutral. Owned roadmap, backlog and user interviews</span></li><li class="wide"><b>Document management</b><span>Product Owner / BA<br>Bluebolt Software</span><span>One repository for the documents of a large corporate group, organized by branch and province. In use</span></li><li class="wide"><b>CMD Royal</b><span>Product Owner / BA<br>Bluebolt Software</span><span>Web, app and POS delivery on schedule in three months, with an eight-member team</span></li></ul></section>
 
 </div>
 <article id="case" hidden></article>
@@ -396,7 +423,7 @@ open:['Collect the first review-time and acceptance figures']}};
 const DOCS=id=>{const n={erp:'Tour_ERP',flight:'Flight_Booking',b2b:'B2B_Portal',hotel:'Hotel_Search',visa:'Visa_Requests'}[id];return[[n+'_PRD','Product requirements (PRD)','Goals, measures, options and decision, scope, user stories with acceptance criteria, risks'],[n+'_Process_and_System','Process and system design','System context, BPMN, rules, requirements, interfaces, acceptance tests, traceability']]};
 const thinkHtml=a=>`<ol class="think">${a.map(x=>`<li><h3>${x[0]}</h3><p>${x[1]}</p><p class="so"><b>So:</b> ${x[2]}</p></li>`).join('')}</ol>`;
 const useHtml=u=>`<blockquote class="story">${u.story}<small>Illustrative story. Names and amounts are made up.</small></blockquote>${u.rows.length?`<dl class="uc">${u.rows.map(r=>`<div><dt>${r[0]}</dt><dd>${r[1]}</dd></div>`).join('')}</dl>`:''}`;
-const docsHtml=id=>`<div class="docs">${DOCS(id).map(d=>`<a href="docs/${d[0]}.pdf" target="_blank" rel="noopener"><small>PDF</small><b>${d[1]}</b><span>${d[2]}</span></a>`).join('')}</div>`;
+const docsHtml=id=>`<div class="docs">${DOCS(id).map(d=>`<a href="${d[0]}.pdf" target="_blank" rel="noopener"><small>PDF</small><b>${d[1]}</b><span>${d[2]}</span></a>`).join('')}</div>`;
 // ---- Diagram data: use case (UML), sequence and state diagrams for each case
 const extraDiagrams={
 erp:{uc:{l:['Accountant','Travel agent'],r:['ERP','Support staff'],c:['Save a receipt','Delete a wrong receipt','See paid and remaining','Match receipt to order','Decide unclear receipts','Find lost events'],e:[['l',0,0],['l',0,1],['l',1,2],['r',0,3],['r',0,5],['r',1,4]]},
@@ -582,8 +609,17 @@ const page=(c,n)=>{const d=po[c.id];return`<div class="intro"><div><a class="bac
 <section class="sec"><h2>Where It Stands</h2><dl class="stand"><div><dt>Now</dt><dd>${d.now}</dd></div><div><dt>Still to answer</dt><dd>${d.q}</dd></div><div><dt>Left out on purpose</dt><dd>${d.x}</dd></div></dl></section>
 <section class="sec"><h2>The Process</h2>${bpmn(details[c.id].bpmn)}</section>
 <section class="sec"><h2>Documents</h2>${docsHtml(c.id)}</section><p style="padding:20px 0 56px">Next: <a class="back" href="#${n.id}">${po[n.id].h}</a></p>`};
-const card=c=>`<a class="item" href="#${c.id}"><div><p class="kind">${kind[c.id]}</p><h3>${po[c.id].h}</h3><p>${c.d}</p><p class="stat${po[c.id].part?' part-live':''}">${po[c.id].st}</p></div><div class="pic" style="--g:${c.g}">${pics[c.id]}</div></a>`;
-$('#list').innerHTML=cases.map(card).join('');
+const ico=d=>`<svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="${d}"/></svg>`;
+const icons={b2b:'M8 40V20l16-12 16 12v20M18 40V28h12v12',hotel:'M6 38V12M6 32h36v6M42 32v-6a6 6 0 0 0-6-6H20v12M13 26a3 3 0 1 0 0-6 3 3 0 0 0 0 6',visa:'M10 6h28v36H10zM24 26a6 6 0 1 0 0-12 6 6 0 0 0 0 12M17 34h14'};
+const stat=c=>`<p class="stat${po[c.id].part?' part-live':''}">${po[c.id].st}</p>`;
+$('#feats').innerHTML=cases.filter(c=>!icons[c.id]).map(c=>`<article class="feat"><div><p class="kind">${kind[c.id]}</p><h3>${po[c.id].h}</h3><p>${c.d}</p>${stat(c)}<p class="arrow"><a href="#${c.id}" aria-label="View case: ${kind[c.id]}">View case</a></p></div><a class="shot" href="#${c.id}" tabindex="-1" aria-hidden="true">${scr(drawn[c.id][{flight:1,erp:0}[c.id]][0])}</a></article>`).join('');
+$('#others').innerHTML=cases.filter(c=>icons[c.id]).map(c=>`<li><a href="#${c.id}">${ico(icons[c.id])}<b>${kind[c.id]}</b><span>${po[c.id].h}</span></a></li>`).join('');
+$('#docs').innerHTML=cases.map(c=>`<li><div class="cover" style="--g:${c.g}" aria-hidden="true">${kind[c.id]}</div><div><h3>${kind[c.id]}</h3><p>${c.d}</p><div class="to">${DOCS(c.id).map(d=>`<a href="${d[0]}.pdf" target="_blank" rel="noopener" aria-label="${kind[c.id]}: ${d[1]} (PDF)">${d[1]}</a>`).join('')}</div></div></li>`).join('');
+// Pen strokes and curves draw themselves when they come into view
+const stroke=(d,b)=>`<svg viewBox="${b}" preserveAspectRatio="none" aria-hidden="true"><path d="${d}"/></svg>`;
+$$('.pen').forEach(e=>e.insertAdjacentHTML('beforeend',e.classList.contains('ring')?stroke('M62 6C30 2 4 18 4 50C4 82 32 96 56 95C84 94 97 74 96 47C95 20 74 5 40 9','0 0 100 100'):stroke('M1 6C30 2 66 3 99 5','0 0 100 10')));
+$$('.wave').forEach(e=>e.innerHTML=e.dataset.d.split(/(?=M)/).map(d=>stroke(d,'0 0 1440 120')).join(''));
+const seen=new IntersectionObserver(a=>a.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');seen.unobserve(e.target)}}),{threshold:.3});$$('.pen,.wave').forEach(e=>seen.observe(e));
 
 const pairs=[['Price and seats','Call us to ask','Live data','Checked before payment'],['Payment','Bank transfer, matched by hand','Safe payment','Tied to the order'],['When something fails','Someone notices, or nobody does','A person when it fails','An owner and a next step']];
 const cell=(k,c,r,h)=>`<div class="${k}" style="--r:${r};grid-column:${c};grid-row:${r}">${h}</div>`;
